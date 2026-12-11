@@ -8,7 +8,7 @@ INOTE / AstroDX 主站的 **한국어** 站点发布仓库。语言代码为 `ko
 - 单语静态站点将通过 GitHub Actions artifact 发布到本仓库的 GitHub Pages。Git 历史只保留说明和发布配置，不提交生成的静态文件。
 - 问题反馈或翻译改进请到 [主仓库 Issues](https://github.com/AdingApkgg/adx-dl/issues)。
 
-当前公开入口仍是 [adxdls.saop.cc](https://adxdls.saop.cc/)。本站的独立部署及域名接入尚未完成。
+本站入口：[adxdls-ko.saop.cc](https://adxdls-ko.saop.cc/)。
 
 ## 发布
 
